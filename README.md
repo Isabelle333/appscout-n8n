@@ -134,5 +134,7 @@ See `docs/` (no keys, tokens, user ids or the ngrok domain are shown).
 
 - No secret is in this repository: `.env` and key files are ignored; the workflows reference
   credentials by name, and n8n stores the secrets encrypted with `N8N_ENCRYPTION_KEY`.
-- The exported workflows contain identifiers (the admin's Telegram user id, the sheet ID, workflow ids),
-  which is why this repository is private.
+- The exported workflows contain identifiers (the admin's Telegram user id, the sheet ID, workflow ids).
+  These are not credentials: the Google Sheet is restricted to the service account and the owner.
+
+
